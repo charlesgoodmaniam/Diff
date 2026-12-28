@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">LumaDiff</string>
+    <string name="studio_tagline">DIFFUSION VIDEO STUDIO</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_player">Player</string>
+    <string name="nav_library">Reels</string>
+    <string name="prompt_label">Scene Prompt</string>
+    <string name="prompt_placeholder">Describe your shot, lighting, subject motion, and camera movement…</string>
+    <string name="enhance_prompt">Enhance</string>
+    <string name="generate_video">Generate Video</string>
+    <string name="cancel_generation">Cancel Render</string>
+    <string name="negative_prompt_label">Negative Prompt (optional)</string>
+    <string name="negative_prompt_placeholder">blur, distortion, watermark, text, low contrast</string>
+    <string name="empty_library_title">Your screening room is empty</string>
+    <string name="empty_library_subtitle">Direct your first diffusion sequence in Studio to synthesize keyframes and compile playable MP4 reels.</string>
+    <string name="start_creating">Open Studio</string>
+    <string name="share_mp4">Share MP4</string>
+    <string name="open_mp4">Play MP4</string>
+    <string name="delete_reel">Delete</string>
+    <string name="delete_confirm_title">Delete this reel?</string>
+    <string name="delete_confirm_body">This removes the project, its keyframes, and the compiled MP4 file from your device.</string>
+    <string name="confirm">Delete</string>
+    <string name="dismiss">Cancel</string>
+    <string name="retry">Retry</string>
+    <string name="regenerate_shot">Regenerate Shot</string>
+    <string name="recompile_mp4">Recompile MP4</string>
+    <string name="settings_title">Diffusion Parameters</string>
+    <string name="temporal_lock_label">Temporal Continuity</string>
+    <string name="temporal_lock_desc">Conditions each frame on the prior keyframe for cohesive motion</string>
+</resources>

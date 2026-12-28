@@ -1,0 +1,6 @@
+{
+  "name": "LumaDiff",
+  "description": "AI diffusion video studio that directs storyboards, synthesizes temporally consistent keyframes, and compiles playable MP4 videos on device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
